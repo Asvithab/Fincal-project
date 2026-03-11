@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { PlusCircle, Calculator, Rocket } from "lucide-react";
+import { PlusCircle, Calculator, Rocket, Target } from "lucide-react";
 import { GoalWizard } from "@/components/calculator/GoalWizard";
 import { UnifiedChart } from "@/components/calculator/UnifiedChart";
 import { GoalCard } from "@/components/calculator/GoalCard";

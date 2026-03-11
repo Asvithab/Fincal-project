@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { X, TrendingUp, AlertCircle } from "lucide-react";
 import { GlassCard } from "@/components/ui/GlassCard";
 import { formatCurrency } from "@/lib/utils";
-import type { CalculateGoalResultSchema } from "@shared/routes";
+import { calculateGoalResultSchema } from "@shared/schema";
 import { z } from "zod";
 
 type Result = z.infer<typeof calculateGoalResultSchema>;
